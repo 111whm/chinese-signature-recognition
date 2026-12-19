@@ -39,7 +39,7 @@ def find_checkpoints():
         except Exception:
             continue
         vocab = ckpt.get("vocab", VOCAB_CHARS)
-        if ckpt["num_classes"] == len(vocab) + 1 and vocab == VOCAB_CHARS:
+        if ckpt["num_classes"] == len(vocab) + 1:
             valid.append(p)
     return valid
 
